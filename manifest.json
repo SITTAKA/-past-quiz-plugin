@@ -4,7 +4,7 @@
   "version": "1.1.0",
   "minAppVersion": "1.0.0",
   "description": "テンプレート形式のノートから設問を抽出しランダム出題(複数選択・選択肢シャッフル・タグ検索・スマホ対応)",
-  "author": "Claude",
+  "author": "SITTAKA",
   "authorUrl": "git+https://github.com/SITTAKA/obsidian-past-quiz.git",
   "isDesktopOnly": false
 }
